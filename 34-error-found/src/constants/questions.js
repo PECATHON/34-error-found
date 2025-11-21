@@ -1,0 +1,25 @@
+export const QUESTION_BANK = [
+  // --- Easy ---
+  { id: 1, question: "Who is the storyteller in 'One Thousand and One Nights'?", options: ["Aladdin", "Scheherazade", "Sinbad", "Ali Baba"], correct: "Scheherazade", explanation: "Scheherazade tells stories to King Shahryar every night.", difficulty: "Easy", category: "Characters" },
+  { id: 2, question: "Which phrase opens the cave in 'Ali Baba and the Forty Thieves'?", options: ["Abracadabra", "Hocus Pocus", "Open Sesame", "Alazam"], correct: "Open Sesame", explanation: "'Open Sesame' reveals the hidden treasure.", difficulty: "Easy", category: "Ali Baba" },
+  { id: 3, question: "How many voyages did Sinbad the Sailor undertake?", options: ["Three", "Seven", "Twelve", "One"], correct: "Seven", explanation: "Sinbad went on seven fantastic voyages.", difficulty: "Easy", category: "Sinbad" },
+  { id: 4, question: "What object is the Genie trapped inside in Aladdin?", options: ["Ring", "Carpet", "Cup", "Lamp"], correct: "Lamp", explanation: "The most powerful Genie is trapped inside the Magic Lamp.", difficulty: "Easy", category: "Aladdin" },
+  { id: 5, question: "What does Aladdin fly on?", options: ["Eagle", "Magic Carpet", "Pegasus", "Dragon"], correct: "Magic Carpet", explanation: "Aladdin uses a Magic Carpet to fly.", difficulty: "Easy", category: "Aladdin" },
+  // --- Medium ---
+  { id: 6, question: "Where is the story of Aladdin originally set?", options: ["Baghdad", "Cairo", "China", "Persia"], correct: "China", explanation: "The original text explicitly states it takes place in China.", difficulty: "Medium", category: "Aladdin" },
+  { id: 7, question: "What was Cassim's profession?", options: ["Woodcutter", "Merchant", "Soldier", "Vizier"], correct: "Merchant", explanation: "Cassim was a wealthy merchant.", difficulty: "Medium", category: "Ali Baba" },
+  { id: 8, question: "Who is the King that Scheherazade tells stories to?", options: ["Shahryar", "Solomon", "Harun al-Rashid", "Shah Zaman"], correct: "Shahryar", explanation: "King Shahryar is the Sassanid King.", difficulty: "Medium", category: "Characters" },
+  { id: 9, question: "What giant bird features in Sinbad's tales?", options: ["Phoenix", "Roc", "Griffin", "Harpy"], correct: "Roc", explanation: "The Roc is an enormous legendary bird of prey.", difficulty: "Medium", category: "Sinbad" },
+  { id: 10, question: "Who killed the Forty Thieves?", options: ["Ali Baba", "Cassim", "Morgiana", "Captain"], correct: "Morgiana", explanation: "Morgiana, the clever slave girl, outsmarted them.", difficulty: "Medium", category: "Ali Baba" },
+  { id: 11, question: "Who finds a genie in a jar?", options: ["The Fisherman", "Abdullah", "Judar", "Ma'aruf"], correct: "The Fisherman", explanation: "From 'The Fisherman and the Jinni'.", difficulty: "Medium", category: "Folklore" },
+  { id: 12, question: "Which Caliph wanders Baghdad in disguise?", options: ["Saladin", "Harun al-Rashid", "Suleiman", "Al-Mamun"], correct: "Harun al-Rashid", explanation: "Harun al-Rashid often observed his subjects in disguise.", difficulty: "Medium", category: "History" },
+  // --- Hard ---
+  { id: 13, question: "In 'The Three Apples', what leads to the murderer?", options: ["Dagger", "Fabric", "Rare Apple", "Coin"], correct: "Rare Apple", explanation: "A rare apple plays a key role in the mystery.", difficulty: "Hard", category: "Folklore" },
+  { id: 14, question: "Name of Aladdin's wicked magician foe?", options: ["Jafar", "Mustapha", "The Maghrabi", "Zorba"], correct: "The Maghrabi", explanation: "Often called the Maghrabi (African) Magician.", difficulty: "Hard", category: "Aladdin" },
+  { id: 15, question: "Which tale has a mechanical flying horse?", options: ["Ebony Horse", "Bronze Horse", "Golden Steed", "Wind Runner"], correct: "Ebony Horse", explanation: "The Tale of the Ebony Horse features a mechanical steed.", difficulty: "Hard", category: "Magic" },
+  { id: 16, question: "How many nights are implied?", options: ["100", "500", "1000", "1001"], correct: "1001", explanation: "Alf Laylah wa-Laylah means 1001 Nights.", difficulty: "Hard", category: "General" },
+  { id: 17, question: "Fate of the Old Man of the Sea?", options: ["Drowns", "Killed by Sinbad", "Flies away", "Befriended"], correct: "Killed by Sinbad", explanation: "Sinbad gets him drunk and kills him to escape.", difficulty: "Hard", category: "Sinbad" },
+  { id: 18, question: "What was in the jar with the Jinni?", options: ["Gold", "Smoke", "Nothing", "Lead seal"], correct: "Smoke", explanation: "The Jinni emerged as smoke.", difficulty: "Hard", category: "Folklore" },
+  { id: 19, question: "What were travelers searching for in 'City of Brass'?", options: ["Bottled Jinn", "Gold City", "Youth Fountain", "Solomon's Ring"], correct: "Bottled Jinn", explanation: "Brass bottles containing imprisoned Jinn.", difficulty: "Hard", category: "Magic" },
+  { id: 20, question: "Who is Shahryar's brother?", options: ["Shah Zaman", "Shah Rukh", "Shah Jahan", "Shah Pahlavi"], correct: "Shah Zaman", explanation: "Shah Zaman ruled Samarkand.", difficulty: "Hard", category: "Characters" }
+];
